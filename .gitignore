@@ -1,0 +1,14 @@
+# Environment secrets
+.env
+
+# Python & dbt
+__pycache__/
+.venv/
+*.pyc
+pipelines/dbt/target/
+pipelines/dbt/dbt_packages/
+
+# Terraform local state & provider binaries
+**/.terraform/
+*.tfstate
+*.tfstate.*
