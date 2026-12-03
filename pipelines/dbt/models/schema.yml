@@ -1,0 +1,30 @@
+version: 2
+
+models:
+  - name: silver_clean_payments
+    description: "Deduplicated cross-border payments normalized to SGD."
+    columns:
+      - name: event_id
+        tests:
+          - unique
+          - not_null
+      - name: transfer_id
+        tests:
+          - unique
+          - not_null
+      - name: amount_sgd
+        tests:
+          - not_null
+
+  - name: gold_fraud_alerts
+    description: "Real-time sliding-window velocity and smurfing fraud alerts."
+    columns:
+      - name: event_id
+        tests:
+          - unique
+          - not_null
+      - name: risk_level
+        tests:
+          - not_null
+          - accepted_values:
+              values: ['CRITICAL', 'HIGH', 'MEDIUM']

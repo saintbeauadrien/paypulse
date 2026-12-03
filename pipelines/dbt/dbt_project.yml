@@ -1,0 +1,15 @@
+name: 'paypulse'
+version: '1.0.0'
+config-version: 2
+
+profile: 'paypulse'
+
+model-paths: ["models"]
+test-paths: ["tests"]
+
+models:
+  paypulse:
+    silver:
+      +materialized: table
+    gold:
+      +materialized: table

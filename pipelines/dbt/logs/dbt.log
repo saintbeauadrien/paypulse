@@ -1,0 +1,919 @@
+[0m03:21:43.576730 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10daf34d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e41bf20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e41bb00>]}
+
+
+============================== 03:21:43.640501 | 7d354b35-712d-4d1d-b1e1-8788db0f7f5c ==============================
+[0m03:21:43.640501 [info ] [MainThread]: Running with dbt=1.12.8
+[0m03:21:43.641579 [debug] [MainThread]: running dbt with arguments {'log_format': 'default', 'profiles_dir': 'pipelines/dbt', 'fail_fast': 'False', 'quiet': 'False', 'printer_width': '80', 'invocation_command': 'dbt run --project-dir pipelines/dbt --profiles-dir pipelines/dbt', 'write_json': 'True', 'introspect': 'True', 'use_experimental_parser': 'False', 'warn_error': 'None', 'no_print': 'None', 'log_cache_events': 'False', 'static_parser': 'True', 'partial_parse': 'True', 'empty': 'False', 'send_anonymous_usage_stats': 'True', 'use_colors': 'True', 'hints_enabled': 'True', 'maximum_seed_size_mib': '1', 'log_path': 'pipelines/dbt/logs', 'target_path': 'None', 'indirect_selection': 'eager', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'debug': 'False', 'version_check': 'True', 'cache_selected_only': 'False'}
+[0m03:21:46.354299 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '7d354b35-712d-4d1d-b1e1-8788db0f7f5c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e5caf30>]}
+[0m03:21:46.478121 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '7d354b35-712d-4d1d-b1e1-8788db0f7f5c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e5a8860>]}
+[0m03:21:46.484461 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m03:21:46.696752 [debug] [MainThread]: checksum: a773cd42879c8348fb71175dd68e225c51f0e16623b437dfface7c03af0e9129, vars: {}, profile: paypulse, target: dev, version: 1.12.8
+[0m03:21:46.698547 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m03:21:46.699204 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': '7d354b35-712d-4d1d-b1e1-8788db0f7f5c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e58ffe0>]}
+[0m03:21:50.399962 [warn ] [MainThread]: [[33mWARNING[0m][MissingArgumentsPropertyInGenericTestDeprecation]: Deprecated
+functionality
+Found top-level arguments to test `accepted_values` defined on
+'gold_fraud_alerts' in package 'paypulse' (models/schema.yml). Arguments to
+generic tests should be nested under the `arguments` property.
+[0m03:21:50.400735 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'deprecation', 'label': '7d354b35-712d-4d1d-b1e1-8788db0f7f5c', 'property_': 'warn', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ee1f4a0>]}
+[0m03:21:50.636779 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '7d354b35-712d-4d1d-b1e1-8788db0f7f5c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e9df680>]}
+[0m03:21:50.820918 [debug] [MainThread]: Wrote artifact WritableManifest to pipelines/dbt/target/manifest.json
+[0m03:21:50.824744 [debug] [MainThread]: Wrote artifact SemanticManifest to pipelines/dbt/target/semantic_manifest.json
+[0m03:21:50.919114 [debug] [MainThread]: Wrote artifact OsiDocument to pipelines/dbt/target/osi_document.json
+[0m03:21:50.981038 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '7d354b35-712d-4d1d-b1e1-8788db0f7f5c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f3ff410>]}
+[0m03:21:50.981663 [info ] [MainThread]: Found 3 models, 9 data tests, 514 macros
+[0m03:21:50.982227 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '7d354b35-712d-4d1d-b1e1-8788db0f7f5c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e7f4dd0>]}
+[0m03:21:50.985416 [info ] [MainThread]: 
+[0m03:21:50.986028 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m03:21:50.986510 [info ] [MainThread]: 
+[0m03:21:50.988311 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m03:21:51.008699 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_paypulse'
+[0m03:21:51.123908 [debug] [ThreadPool]: Using duckdb connection "list_paypulse"
+[0m03:21:51.124465 [debug] [ThreadPool]: On list_paypulse: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "paypulse", "target_name": "dev", "connection_name": "list_paypulse"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"paypulse"'
+    
+  
+  
+[0m03:21:51.124905 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m03:21:55.693528 [debug] [ThreadPool]: SQL status: OK in 4.568 seconds
+[0m03:21:55.696322 [debug] [ThreadPool]: On list_paypulse: Close
+[0m03:21:55.697658 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_paypulse, now create_paypulse_main)
+[0m03:21:55.698517 [debug] [ThreadPool]: Creating schema "database: "paypulse"
+schema: "main"
+"
+[0m03:21:55.710781 [debug] [ThreadPool]: Using duckdb connection "create_paypulse_main"
+[0m03:21:55.711541 [debug] [ThreadPool]: On create_paypulse_main: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "paypulse", "target_name": "dev", "connection_name": "create_paypulse_main"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='paypulse'
+        and type != 'duckdb'
+    
+  
+[0m03:21:55.712220 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m03:21:55.718093 [debug] [ThreadPool]: SQL status: OK in 0.006 seconds
+[0m03:21:55.721078 [debug] [ThreadPool]: Using duckdb connection "create_paypulse_main"
+[0m03:21:55.721777 [debug] [ThreadPool]: On create_paypulse_main: BEGIN
+[0m03:21:55.723636 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m03:21:55.724147 [debug] [ThreadPool]: Using duckdb connection "create_paypulse_main"
+[0m03:21:55.724634 [debug] [ThreadPool]: On create_paypulse_main: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "paypulse", "target_name": "dev", "connection_name": "create_paypulse_main"} */
+
+    
+    
+        create schema if not exists "paypulse"."main"
+    
+[0m03:21:55.725678 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m03:21:55.726968 [debug] [ThreadPool]: On create_paypulse_main: COMMIT
+[0m03:21:55.727515 [debug] [ThreadPool]: Using duckdb connection "create_paypulse_main"
+[0m03:21:55.727934 [debug] [ThreadPool]: On create_paypulse_main: COMMIT
+[0m03:21:55.728955 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m03:21:55.729432 [debug] [ThreadPool]: On create_paypulse_main: Close
+[0m03:21:55.731379 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly create_paypulse_main, now list_paypulse_main)
+[0m03:21:55.739774 [debug] [ThreadPool]: Using duckdb connection "list_paypulse_main"
+[0m03:21:55.740314 [debug] [ThreadPool]: On list_paypulse_main: BEGIN
+[0m03:21:55.740691 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m03:21:55.743737 [debug] [ThreadPool]: SQL status: OK in 0.003 seconds
+[0m03:21:55.744167 [debug] [ThreadPool]: Using duckdb connection "list_paypulse_main"
+[0m03:21:55.744570 [debug] [ThreadPool]: On list_paypulse_main: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "paypulse", "target_name": "dev", "connection_name": "list_paypulse_main"} */
+select
+      'paypulse' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main'
+    and lower(table_catalog) = 'paypulse'
+  
+[0m03:21:55.749036 [debug] [ThreadPool]: SQL status: OK in 0.004 seconds
+[0m03:21:55.750598 [debug] [ThreadPool]: On list_paypulse_main: ROLLBACK
+[0m03:21:55.751384 [debug] [ThreadPool]: On list_paypulse_main: Close
+[0m03:21:55.752266 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '7d354b35-712d-4d1d-b1e1-8788db0f7f5c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f3d6de0>]}
+[0m03:21:55.752901 [debug] [MainThread]: Using duckdb connection "master"
+[0m03:21:55.753300 [debug] [MainThread]: On master: BEGIN
+[0m03:21:55.753672 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m03:21:55.756680 [debug] [MainThread]: SQL status: OK in 0.003 seconds
+[0m03:21:55.757111 [debug] [MainThread]: On master: COMMIT
+[0m03:21:55.757543 [debug] [MainThread]: Using duckdb connection "master"
+[0m03:21:55.757935 [debug] [MainThread]: On master: COMMIT
+[0m03:21:55.758684 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m03:21:55.759100 [debug] [MainThread]: On master: Close
+[0m03:21:55.767881 [debug] [Thread-1 (]: Began running node model.paypulse.silver_clean_payments
+[0m03:21:55.768672 [info ] [Thread-1 (]: 1 of 3 START sql table model main.silver_clean_payments ........................ [RUN]
+[0m03:21:55.769385 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_paypulse_main, now model.paypulse.silver_clean_payments)
+[0m03:21:55.769959 [debug] [Thread-1 (]: Began compiling node model.paypulse.silver_clean_payments
+[0m03:21:55.780727 [debug] [Thread-1 (]: Writing injected SQL for node "model.paypulse.silver_clean_payments"
+[0m03:21:55.783332 [debug] [Thread-1 (]: Began executing node model.paypulse.silver_clean_payments
+[0m03:21:55.785025 [debug] [Thread-1 (]: Using duckdb connection "model.paypulse.silver_clean_payments"
+[0m03:21:55.785555 [debug] [Thread-1 (]: On model.paypulse.silver_clean_payments: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "paypulse", "target_name": "dev", "node_id": "model.paypulse.silver_clean_payments"} */
+select database_name, type from duckdb_databases()
+[0m03:21:55.786063 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m03:21:55.789679 [debug] [Thread-1 (]: SQL status: OK in 0.004 seconds
+[0m03:21:55.791674 [debug] [Thread-1 (]: Using duckdb connection "model.paypulse.silver_clean_payments"
+[0m03:21:55.792455 [debug] [Thread-1 (]: On model.paypulse.silver_clean_payments: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "paypulse", "target_name": "dev", "node_id": "model.paypulse.silver_clean_payments"} */
+
+                    select table_name, constraint_type from duckdb_constraints()
+                    where lower(database_name) = lower('paypulse')
+                      and lower(schema_name) = lower('main')
+                      and constraint_type in ('PRIMARY KEY', 'UNIQUE', 'FOREIGN KEY')
+                    
+[0m03:21:55.804648 [debug] [Thread-1 (]: SQL status: OK in 0.011 seconds
+[0m03:21:55.932091 [debug] [Thread-1 (]: Writing runtime sql for node "model.paypulse.silver_clean_payments"
+[0m03:21:55.934488 [debug] [Thread-1 (]: Using duckdb connection "model.paypulse.silver_clean_payments"
+[0m03:21:55.935161 [debug] [Thread-1 (]: On model.paypulse.silver_clean_payments: BEGIN
+[0m03:21:55.936500 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m03:21:55.937233 [debug] [Thread-1 (]: Using duckdb connection "model.paypulse.silver_clean_payments"
+[0m03:21:55.938016 [debug] [Thread-1 (]: On model.paypulse.silver_clean_payments: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "paypulse", "target_name": "dev", "node_id": "model.paypulse.silver_clean_payments"} */
+
+    
+
+    create  table
+      "paypulse"."main"."silver_clean_payments__dbt_tmp"
+  
+    
+    as (
+      WITH
+    raw_bronze AS (
+        SELECT
+            *
+        FROM
+            read_parquet (
+                's3://paypulse-dev-lakehouse-local/bronze/*/*.parquet',
+                hive_partitioning = true
+            )
+    ),
+    deduplicated AS (
+        SELECT
+            event_id,
+            transfer_id,
+            from_account,
+            to_account,
+            CAST(amount AS DECIMAL(14, 2)) AS original_amount,
+            UPPER(currency) AS currency,
+            CASE UPPER(currency)
+                WHEN 'SGD' THEN CAST(amount AS DECIMAL(14, 2))
+                WHEN 'AUD' THEN ROUND(CAST(amount AS DECIMAL(14, 2)) * 0.88, 2)
+                WHEN 'MYR' THEN ROUND(CAST(amount AS DECIMAL(14, 2)) * 0.30, 2)
+                ELSE CAST(amount AS DECIMAL(14, 2))
+            END AS amount_sgd,
+            merchant_category,
+            CAST(timestamp AS TIMESTAMPTZ) AS event_ts,
+            CAST(ingested_at AS TIMESTAMPTZ) AS ingested_ts,
+            dt AS partition_date,
+            ROW_NUMBER() OVER (
+                PARTITION BY
+                    event_id
+                ORDER BY
+                    CAST(ingested_at AS TIMESTAMPTZ) ASC
+            ) AS row_num
+        FROM
+            raw_bronze
+    )
+SELECT
+    event_id,
+    transfer_id,
+    from_account,
+    to_account,
+    original_amount,
+    currency,
+    amount_sgd,
+    merchant_category,
+    event_ts,
+    ingested_ts,
+    partition_date
+FROM
+    deduplicated
+WHERE
+    row_num = 1
+    );
+    
+  
+[0m03:21:56.554574 [debug] [Thread-1 (]: SQL status: OK in 0.616 seconds
+[0m03:21:56.565328 [debug] [Thread-1 (]: Using duckdb connection "model.paypulse.silver_clean_payments"
+[0m03:21:56.565960 [debug] [Thread-1 (]: On model.paypulse.silver_clean_payments: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "paypulse", "target_name": "dev", "node_id": "model.paypulse.silver_clean_payments"} */
+alter table "paypulse"."main"."silver_clean_payments__dbt_tmp" rename to "silver_clean_payments"
+[0m03:21:56.567401 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m03:21:56.597797 [debug] [Thread-1 (]: On model.paypulse.silver_clean_payments: COMMIT
+[0m03:21:56.598516 [debug] [Thread-1 (]: Using duckdb connection "model.paypulse.silver_clean_payments"
+[0m03:21:56.598983 [debug] [Thread-1 (]: On model.paypulse.silver_clean_payments: COMMIT
+[0m03:21:56.601475 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m03:21:56.607773 [debug] [Thread-1 (]: Using duckdb connection "model.paypulse.silver_clean_payments"
+[0m03:21:56.608328 [debug] [Thread-1 (]: On model.paypulse.silver_clean_payments: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "paypulse", "target_name": "dev", "node_id": "model.paypulse.silver_clean_payments"} */
+
+      drop table if exists "paypulse"."main"."silver_clean_payments__dbt_backup" cascade
+    
+[0m03:21:56.609408 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m03:21:56.613533 [debug] [Thread-1 (]: On model.paypulse.silver_clean_payments: Close
+[0m03:21:56.616831 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '7d354b35-712d-4d1d-b1e1-8788db0f7f5c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f8440b0>]}
+[0m03:21:56.617779 [info ] [Thread-1 (]: 1 of 3 OK created sql table model main.silver_clean_payments ................... [[32mOK[0m in 0.85s]
+[0m03:21:56.618800 [debug] [Thread-1 (]: Finished running node model.paypulse.silver_clean_payments
+[0m03:21:56.620655 [debug] [Thread-1 (]: Began running node model.paypulse.gold_fraud_alerts
+[0m03:21:56.621525 [info ] [Thread-1 (]: 2 of 3 START sql table model main.gold_fraud_alerts ............................ [RUN]
+[0m03:21:56.622568 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.paypulse.silver_clean_payments, now model.paypulse.gold_fraud_alerts)
+[0m03:21:56.623145 [debug] [Thread-1 (]: Began compiling node model.paypulse.gold_fraud_alerts
+[0m03:21:56.633820 [debug] [Thread-1 (]: Writing injected SQL for node "model.paypulse.gold_fraud_alerts"
+[0m03:21:56.634906 [debug] [Thread-1 (]: Began executing node model.paypulse.gold_fraud_alerts
+[0m03:21:56.639484 [debug] [Thread-1 (]: Writing runtime sql for node "model.paypulse.gold_fraud_alerts"
+[0m03:21:56.641043 [debug] [Thread-1 (]: Using duckdb connection "model.paypulse.gold_fraud_alerts"
+[0m03:21:56.641677 [debug] [Thread-1 (]: On model.paypulse.gold_fraud_alerts: BEGIN
+[0m03:21:56.642134 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m03:21:56.646364 [debug] [Thread-1 (]: SQL status: OK in 0.004 seconds
+[0m03:21:56.647005 [debug] [Thread-1 (]: Using duckdb connection "model.paypulse.gold_fraud_alerts"
+[0m03:21:56.647641 [debug] [Thread-1 (]: On model.paypulse.gold_fraud_alerts: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "paypulse", "target_name": "dev", "node_id": "model.paypulse.gold_fraud_alerts"} */
+
+    
+
+    create  table
+      "paypulse"."main"."gold_fraud_alerts__dbt_tmp"
+  
+    
+    as (
+      WITH windowed_activity AS (
+    SELECT
+        event_id,
+        transfer_id,
+        from_account,
+        to_account,
+        currency,
+        original_amount,
+        amount_sgd,
+        merchant_category,
+        event_ts,
+        COUNT(*) OVER (
+            PARTITION BY from_account
+            ORDER BY event_ts
+            RANGE BETWEEN INTERVAL '10 minutes' PRECEDING AND CURRENT ROW
+        ) AS tx_count_10m,
+        SUM(amount_sgd) OVER (
+            PARTITION BY from_account
+            ORDER BY event_ts
+            RANGE BETWEEN INTERVAL '10 minutes' PRECEDING AND CURRENT ROW
+        ) AS total_sgd_10m
+    FROM "paypulse"."main"."silver_clean_payments"
+)
+
+SELECT
+    event_id,
+    transfer_id,
+    from_account,
+    to_account,
+    currency,
+    original_amount,
+    amount_sgd,
+    merchant_category,
+    event_ts,
+    tx_count_10m,
+    ROUND(total_sgd_10m, 2) AS total_sgd_10m,
+    CASE
+        WHEN tx_count_10m >= 5 AND total_sgd_10m >= 10000 THEN 'CRITICAL'
+        WHEN tx_count_10m >= 5 OR total_sgd_10m >= 10000 THEN 'HIGH'
+        WHEN merchant_category = 'high_risk_crypto_offramp' AND amount_sgd >= 2500 THEN 'MEDIUM'
+        ELSE 'NORMAL'
+    END AS risk_level,
+    CASE
+        WHEN tx_count_10m >= 5 AND total_sgd_10m >= 10000 THEN 'VELOCITY_BURST_AND_SMURFING'
+        WHEN tx_count_10m >= 5 THEN 'HIGH_VELOCITY_BURST'
+        WHEN total_sgd_10m >= 10000 THEN 'HIGH_VALUE_SMURFING'
+        WHEN merchant_category = 'high_risk_crypto_offramp' AND amount_sgd >= 2500 THEN 'HIGH_RISK_CRYPTO_OFFRAMP'
+        ELSE 'NONE'
+    END AS alert_reason
+FROM windowed_activity
+WHERE
+    tx_count_10m >= 5
+    OR total_sgd_10m >= 10000
+    OR (merchant_category = 'high_risk_crypto_offramp' AND amount_sgd >= 2500)
+ORDER BY event_ts DESC
+    );
+    
+  
+[0m03:21:56.659047 [debug] [Thread-1 (]: SQL status: OK in 0.011 seconds
+[0m03:21:56.662865 [debug] [Thread-1 (]: Using duckdb connection "model.paypulse.gold_fraud_alerts"
+[0m03:21:56.663444 [debug] [Thread-1 (]: On model.paypulse.gold_fraud_alerts: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "paypulse", "target_name": "dev", "node_id": "model.paypulse.gold_fraud_alerts"} */
+alter table "paypulse"."main"."gold_fraud_alerts__dbt_tmp" rename to "gold_fraud_alerts"
+[0m03:21:56.665016 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m03:21:56.669008 [debug] [Thread-1 (]: On model.paypulse.gold_fraud_alerts: COMMIT
+[0m03:21:56.669608 [debug] [Thread-1 (]: Using duckdb connection "model.paypulse.gold_fraud_alerts"
+[0m03:21:56.670197 [debug] [Thread-1 (]: On model.paypulse.gold_fraud_alerts: COMMIT
+[0m03:21:56.672164 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m03:21:56.674692 [debug] [Thread-1 (]: Using duckdb connection "model.paypulse.gold_fraud_alerts"
+[0m03:21:56.675868 [debug] [Thread-1 (]: On model.paypulse.gold_fraud_alerts: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "paypulse", "target_name": "dev", "node_id": "model.paypulse.gold_fraud_alerts"} */
+
+      drop table if exists "paypulse"."main"."gold_fraud_alerts__dbt_backup" cascade
+    
+[0m03:21:56.677518 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m03:21:56.679557 [debug] [Thread-1 (]: On model.paypulse.gold_fraud_alerts: Close
+[0m03:21:56.680389 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '7d354b35-712d-4d1d-b1e1-8788db0f7f5c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10fa395e0>]}
+[0m03:21:56.681141 [info ] [Thread-1 (]: 2 of 3 OK created sql table model main.gold_fraud_alerts ....................... [[32mOK[0m in 0.06s]
+[0m03:21:56.682154 [debug] [Thread-1 (]: Finished running node model.paypulse.gold_fraud_alerts
+[0m03:21:56.683155 [debug] [Thread-1 (]: Began running node model.paypulse.gold_daily_corridor_metrics
+[0m03:21:56.683756 [info ] [Thread-1 (]: 3 of 3 START sql table model main.gold_daily_corridor_metrics .................. [RUN]
+[0m03:21:56.684432 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.paypulse.gold_fraud_alerts, now model.paypulse.gold_daily_corridor_metrics)
+[0m03:21:56.684914 [debug] [Thread-1 (]: Began compiling node model.paypulse.gold_daily_corridor_metrics
+[0m03:21:56.687521 [debug] [Thread-1 (]: Writing injected SQL for node "model.paypulse.gold_daily_corridor_metrics"
+[0m03:21:56.693580 [debug] [Thread-1 (]: Began executing node model.paypulse.gold_daily_corridor_metrics
+[0m03:21:56.700707 [debug] [Thread-1 (]: Writing runtime sql for node "model.paypulse.gold_daily_corridor_metrics"
+[0m03:21:56.701717 [debug] [Thread-1 (]: Using duckdb connection "model.paypulse.gold_daily_corridor_metrics"
+[0m03:21:56.702218 [debug] [Thread-1 (]: On model.paypulse.gold_daily_corridor_metrics: BEGIN
+[0m03:21:56.702716 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m03:21:56.706373 [debug] [Thread-1 (]: SQL status: OK in 0.004 seconds
+[0m03:21:56.707488 [debug] [Thread-1 (]: Using duckdb connection "model.paypulse.gold_daily_corridor_metrics"
+[0m03:21:56.708068 [debug] [Thread-1 (]: On model.paypulse.gold_daily_corridor_metrics: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "paypulse", "target_name": "dev", "node_id": "model.paypulse.gold_daily_corridor_metrics"} */
+
+    
+
+    create  table
+      "paypulse"."main"."gold_daily_corridor_metrics__dbt_tmp"
+  
+    
+    as (
+      WITH payments AS (
+    SELECT * FROM "paypulse"."main"."silver_clean_payments"
+),
+alerts AS (
+    SELECT event_id, risk_level FROM "paypulse"."main"."gold_fraud_alerts"
+)
+
+SELECT
+    p.partition_date,
+    p.currency AS source_currency,
+    COUNT(p.event_id) AS total_transfers,
+    COUNT(DISTINCT p.from_account) AS unique_senders,
+    ROUND(SUM(p.original_amount), 2) AS total_original_volume,
+    ROUND(SUM(p.amount_sgd), 2) AS total_volume_sgd,
+    COUNT(a.event_id) AS flagged_fraud_count,
+    ROUND(
+        100.0 * COUNT(a.event_id) / NULLIF(COUNT(p.event_id), 0),
+        2
+    ) AS fraud_rate_pct
+FROM payments p
+LEFT JOIN alerts a ON p.event_id = a.event_id
+GROUP BY 1, 2
+ORDER BY 1 DESC, 6 DESC
+    );
+    
+  
+[0m03:21:56.724400 [debug] [Thread-1 (]: SQL status: OK in 0.016 seconds
+[0m03:21:56.727604 [debug] [Thread-1 (]: Using duckdb connection "model.paypulse.gold_daily_corridor_metrics"
+[0m03:21:56.728180 [debug] [Thread-1 (]: On model.paypulse.gold_daily_corridor_metrics: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "paypulse", "target_name": "dev", "node_id": "model.paypulse.gold_daily_corridor_metrics"} */
+alter table "paypulse"."main"."gold_daily_corridor_metrics__dbt_tmp" rename to "gold_daily_corridor_metrics"
+[0m03:21:56.729509 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m03:21:56.732207 [debug] [Thread-1 (]: On model.paypulse.gold_daily_corridor_metrics: COMMIT
+[0m03:21:56.732723 [debug] [Thread-1 (]: Using duckdb connection "model.paypulse.gold_daily_corridor_metrics"
+[0m03:21:56.733243 [debug] [Thread-1 (]: On model.paypulse.gold_daily_corridor_metrics: COMMIT
+[0m03:21:56.735050 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m03:21:56.737749 [debug] [Thread-1 (]: Using duckdb connection "model.paypulse.gold_daily_corridor_metrics"
+[0m03:21:56.738543 [debug] [Thread-1 (]: On model.paypulse.gold_daily_corridor_metrics: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "paypulse", "target_name": "dev", "node_id": "model.paypulse.gold_daily_corridor_metrics"} */
+
+      drop table if exists "paypulse"."main"."gold_daily_corridor_metrics__dbt_backup" cascade
+    
+[0m03:21:56.739659 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m03:21:56.741959 [debug] [Thread-1 (]: On model.paypulse.gold_daily_corridor_metrics: Close
+[0m03:21:56.742717 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '7d354b35-712d-4d1d-b1e1-8788db0f7f5c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10fabf470>]}
+[0m03:21:56.743521 [info ] [Thread-1 (]: 3 of 3 OK created sql table model main.gold_daily_corridor_metrics ............. [[32mOK[0m in 0.06s]
+[0m03:21:56.744401 [debug] [Thread-1 (]: Finished running node model.paypulse.gold_daily_corridor_metrics
+[0m03:21:56.746006 [debug] [MainThread]: Using duckdb connection "master"
+[0m03:21:56.746435 [debug] [MainThread]: On master: BEGIN
+[0m03:21:56.746870 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m03:21:56.750586 [debug] [MainThread]: SQL status: OK in 0.003 seconds
+[0m03:21:56.751103 [debug] [MainThread]: On master: COMMIT
+[0m03:21:56.751725 [debug] [MainThread]: Using duckdb connection "master"
+[0m03:21:56.752212 [debug] [MainThread]: On master: COMMIT
+[0m03:21:56.753810 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m03:21:56.754477 [debug] [MainThread]: On master: Close
+[0m03:21:56.755514 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m03:21:56.755912 [debug] [MainThread]: Connection 'model.paypulse.gold_daily_corridor_metrics' was properly closed.
+[0m03:21:56.757161 [info ] [MainThread]: 
+[0m03:21:56.757949 [info ] [MainThread]: Finished running 3 table models in 0 hours 0 minutes and 5.77 seconds (5.77s).
+[0m03:21:56.760288 [debug] [MainThread]: Command end result
+[0m03:21:56.825776 [debug] [MainThread]: Wrote artifact WritableManifest to pipelines/dbt/target/manifest.json
+[0m03:21:56.832215 [debug] [MainThread]: Wrote artifact SemanticManifest to pipelines/dbt/target/semantic_manifest.json
+[0m03:21:56.838129 [debug] [MainThread]: Wrote artifact OsiDocument to pipelines/dbt/target/osi_document.json
+[0m03:21:56.857244 [debug] [MainThread]: Wrote artifact RunExecutionResult to pipelines/dbt/target/run_results.json
+[0m03:21:56.859232 [info ] [MainThread]: 
+[0m03:21:56.860704 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m03:21:56.862277 [info ] [MainThread]: 
+[0m03:21:56.863174 [info ] [MainThread]: Done. PASS=3 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=3
+[0m03:21:56.866675 [warn ] [MainThread]: [[33mWARNING[0m][DeprecationsSummary]: Deprecated functionality
+Summary of encountered deprecations:
+- MissingArgumentsPropertyInGenericTestDeprecation: 1 occurrence
+To see all deprecation instances instead of just the first occurrence of each,
+run command again with the `--show-all-deprecations` flag. You may also need to
+run with `--no-partial-parse` as some deprecations are only encountered during
+parsing.
+[0m03:21:56.868814 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 13.468518, "process_in_blocks": "0", "process_kernel_time": 1.805749, "process_mem_max_rss": "243933184", "process_out_blocks": "0", "process_user_time": 11.851691}
+[0m03:21:56.875992 [debug] [MainThread]: Command `dbt run` succeeded at 03:21:56.875716 after 13.48 seconds
+[0m03:21:56.877244 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e0dbec0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10daf34d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e5cd610>]}
+[0m03:21:56.879580 [debug] [MainThread]: Flushing usage events
+[0m03:21:58.554798 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m03:22:03.606597 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f757b90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1109a2b40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1109a1790>]}
+
+
+============================== 03:22:03.617548 | 94ea5b9c-8ec4-406c-a322-b35448828e11 ==============================
+[0m03:22:03.617548 [info ] [MainThread]: Running with dbt=1.12.8
+[0m03:22:03.618768 [debug] [MainThread]: running dbt with arguments {'use_experimental_parser': 'False', 'use_colors': 'True', 'warn_error': 'None', 'maximum_seed_size_mib': '1', 'printer_width': '80', 'log_path': 'pipelines/dbt/logs', 'log_format': 'default', 'target_path': 'None', 'static_parser': 'True', 'invocation_command': 'dbt test --project-dir pipelines/dbt --profiles-dir pipelines/dbt', 'send_anonymous_usage_stats': 'True', 'empty': 'None', 'log_cache_events': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'quiet': 'False', 'write_json': 'True', 'fail_fast': 'False', 'indirect_selection': 'eager', 'no_print': 'None', 'version_check': 'True', 'debug': 'False', 'profiles_dir': 'pipelines/dbt', 'cache_selected_only': 'False', 'introspect': 'True', 'hints_enabled': 'True', 'partial_parse': 'True'}
+[0m03:22:04.238497 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '94ea5b9c-8ec4-406c-a322-b35448828e11', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f9e61b0>]}
+[0m03:22:04.397814 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '94ea5b9c-8ec4-406c-a322-b35448828e11', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1109a0d10>]}
+[0m03:22:04.404257 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m03:22:04.643912 [debug] [MainThread]: checksum: a773cd42879c8348fb71175dd68e225c51f0e16623b437dfface7c03af0e9129, vars: {}, profile: paypulse, target: dev, version: 1.12.8
+[0m03:22:05.532142 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m03:22:05.532948 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m03:22:05.533573 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m03:22:05.604667 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '94ea5b9c-8ec4-406c-a322-b35448828e11', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x110d17fb0>]}
+[0m03:22:06.432357 [debug] [MainThread]: Wrote artifact WritableManifest to pipelines/dbt/target/manifest.json
+[0m03:22:06.437808 [debug] [MainThread]: Wrote artifact SemanticManifest to pipelines/dbt/target/semantic_manifest.json
+[0m03:22:06.478936 [debug] [MainThread]: Wrote artifact OsiDocument to pipelines/dbt/target/osi_document.json
+[0m03:22:06.842013 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '94ea5b9c-8ec4-406c-a322-b35448828e11', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x110d2f9b0>]}
+[0m03:22:06.843549 [info ] [MainThread]: Found 3 models, 9 data tests, 514 macros
+[0m03:22:06.845867 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '94ea5b9c-8ec4-406c-a322-b35448828e11', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x111162570>]}
+[0m03:22:06.850938 [info ] [MainThread]: 
+[0m03:22:06.955208 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m03:22:06.956213 [info ] [MainThread]: 
+[0m03:22:06.957323 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m03:22:07.006652 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_paypulse_main'
+[0m03:22:07.141347 [debug] [ThreadPool]: Using duckdb connection "list_paypulse_main"
+[0m03:22:07.142175 [debug] [ThreadPool]: On list_paypulse_main: BEGIN
+[0m03:22:07.142950 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m03:22:07.327340 [debug] [ThreadPool]: SQL status: OK in 0.184 seconds
+[0m03:22:07.328110 [debug] [ThreadPool]: Using duckdb connection "list_paypulse_main"
+[0m03:22:07.328733 [debug] [ThreadPool]: On list_paypulse_main: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "paypulse", "target_name": "dev", "connection_name": "list_paypulse_main"} */
+select
+      'paypulse' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main'
+    and lower(table_catalog) = 'paypulse'
+  
+[0m03:22:07.353208 [debug] [ThreadPool]: SQL status: OK in 0.020 seconds
+[0m03:22:07.359330 [debug] [ThreadPool]: On list_paypulse_main: ROLLBACK
+[0m03:22:07.360604 [debug] [ThreadPool]: On list_paypulse_main: Close
+[0m03:22:07.364859 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '94ea5b9c-8ec4-406c-a322-b35448828e11', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x110e469f0>]}
+[0m03:22:07.365844 [debug] [MainThread]: Using duckdb connection "master"
+[0m03:22:07.366466 [debug] [MainThread]: On master: BEGIN
+[0m03:22:07.367047 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m03:22:07.371562 [debug] [MainThread]: SQL status: OK in 0.004 seconds
+[0m03:22:07.372344 [debug] [MainThread]: On master: COMMIT
+[0m03:22:07.373033 [debug] [MainThread]: Using duckdb connection "master"
+[0m03:22:07.373791 [debug] [MainThread]: On master: COMMIT
+[0m03:22:07.374897 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m03:22:07.375551 [debug] [MainThread]: On master: Close
+[0m03:22:07.381110 [debug] [Thread-1 (]: Began running node test.paypulse.accepted_values_gold_fraud_alerts_risk_level__CRITICAL__HIGH__MEDIUM.0f07825f16
+[0m03:22:07.381720 [info ] [Thread-1 (]: 1 of 9 START test accepted_values_gold_fraud_alerts_risk_level__CRITICAL__HIGH__MEDIUM  [RUN]
+[0m03:22:07.382562 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_paypulse_main, now test.paypulse.accepted_values_gold_fraud_alerts_risk_level__CRITICAL__HIGH__MEDIUM.0f07825f16)
+[0m03:22:07.383090 [debug] [Thread-1 (]: Began compiling node test.paypulse.accepted_values_gold_fraud_alerts_risk_level__CRITICAL__HIGH__MEDIUM.0f07825f16
+[0m03:22:07.444146 [debug] [Thread-1 (]: Writing injected SQL for node "test.paypulse.accepted_values_gold_fraud_alerts_risk_level__CRITICAL__HIGH__MEDIUM.0f07825f16"
+[0m03:22:07.445720 [debug] [Thread-1 (]: Began executing node test.paypulse.accepted_values_gold_fraud_alerts_risk_level__CRITICAL__HIGH__MEDIUM.0f07825f16
+[0m03:22:07.447167 [debug] [Thread-1 (]: Using duckdb connection "test.paypulse.accepted_values_gold_fraud_alerts_risk_level__CRITICAL__HIGH__MEDIUM.0f07825f16"
+[0m03:22:07.447737 [debug] [Thread-1 (]: On test.paypulse.accepted_values_gold_fraud_alerts_risk_level__CRITICAL__HIGH__MEDIUM.0f07825f16: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "paypulse", "target_name": "dev", "node_id": "test.paypulse.accepted_values_gold_fraud_alerts_risk_level__CRITICAL__HIGH__MEDIUM.0f07825f16"} */
+select database_name, type from duckdb_databases()
+[0m03:22:07.448232 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m03:22:07.452066 [debug] [Thread-1 (]: SQL status: OK in 0.004 seconds
+[0m03:22:07.453926 [debug] [Thread-1 (]: Using duckdb connection "test.paypulse.accepted_values_gold_fraud_alerts_risk_level__CRITICAL__HIGH__MEDIUM.0f07825f16"
+[0m03:22:07.454538 [debug] [Thread-1 (]: On test.paypulse.accepted_values_gold_fraud_alerts_risk_level__CRITICAL__HIGH__MEDIUM.0f07825f16: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "paypulse", "target_name": "dev", "node_id": "test.paypulse.accepted_values_gold_fraud_alerts_risk_level__CRITICAL__HIGH__MEDIUM.0f07825f16"} */
+
+                    select table_name, constraint_type from duckdb_constraints()
+                    where lower(database_name) = lower('paypulse')
+                      and lower(schema_name) = lower('main_dbt_test__audit')
+                      and constraint_type in ('PRIMARY KEY', 'UNIQUE', 'FOREIGN KEY')
+                    
+[0m03:22:07.467822 [debug] [Thread-1 (]: SQL status: OK in 0.013 seconds
+[0m03:22:07.501933 [debug] [Thread-1 (]: Writing runtime sql for node "test.paypulse.accepted_values_gold_fraud_alerts_risk_level__CRITICAL__HIGH__MEDIUM.0f07825f16"
+[0m03:22:07.503165 [debug] [Thread-1 (]: Using duckdb connection "test.paypulse.accepted_values_gold_fraud_alerts_risk_level__CRITICAL__HIGH__MEDIUM.0f07825f16"
+[0m03:22:07.503700 [debug] [Thread-1 (]: On test.paypulse.accepted_values_gold_fraud_alerts_risk_level__CRITICAL__HIGH__MEDIUM.0f07825f16: BEGIN
+[0m03:22:07.504862 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m03:22:07.505763 [debug] [Thread-1 (]: Using duckdb connection "test.paypulse.accepted_values_gold_fraud_alerts_risk_level__CRITICAL__HIGH__MEDIUM.0f07825f16"
+[0m03:22:07.506630 [debug] [Thread-1 (]: On test.paypulse.accepted_values_gold_fraud_alerts_risk_level__CRITICAL__HIGH__MEDIUM.0f07825f16: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "paypulse", "target_name": "dev", "node_id": "test.paypulse.accepted_values_gold_fraud_alerts_risk_level__CRITICAL__HIGH__MEDIUM.0f07825f16"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+with all_values as (
+
+    select
+        risk_level as value_field,
+        count(*) as n_records
+
+    from "paypulse"."main"."gold_fraud_alerts"
+    group by risk_level
+
+)
+
+select *
+from all_values
+where value_field not in (
+    'CRITICAL','HIGH','MEDIUM'
+)
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m03:22:07.511937 [debug] [Thread-1 (]: SQL status: OK in 0.004 seconds
+[0m03:22:07.523511 [debug] [Thread-1 (]: On test.paypulse.accepted_values_gold_fraud_alerts_risk_level__CRITICAL__HIGH__MEDIUM.0f07825f16: ROLLBACK
+[0m03:22:07.525942 [debug] [Thread-1 (]: On test.paypulse.accepted_values_gold_fraud_alerts_risk_level__CRITICAL__HIGH__MEDIUM.0f07825f16: Close
+[0m03:22:07.527279 [info ] [Thread-1 (]: 1 of 9 PASS accepted_values_gold_fraud_alerts_risk_level__CRITICAL__HIGH__MEDIUM  [[32mPASS[0m in 0.14s]
+[0m03:22:07.528754 [debug] [Thread-1 (]: Finished running node test.paypulse.accepted_values_gold_fraud_alerts_risk_level__CRITICAL__HIGH__MEDIUM.0f07825f16
+[0m03:22:07.529871 [debug] [Thread-1 (]: Began running node test.paypulse.not_null_gold_fraud_alerts_event_id.75ab2044c0
+[0m03:22:07.530811 [info ] [Thread-1 (]: 2 of 9 START test not_null_gold_fraud_alerts_event_id .......................... [RUN]
+[0m03:22:07.532012 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.paypulse.accepted_values_gold_fraud_alerts_risk_level__CRITICAL__HIGH__MEDIUM.0f07825f16, now test.paypulse.not_null_gold_fraud_alerts_event_id.75ab2044c0)
+[0m03:22:07.532911 [debug] [Thread-1 (]: Began compiling node test.paypulse.not_null_gold_fraud_alerts_event_id.75ab2044c0
+[0m03:22:07.644367 [debug] [Thread-1 (]: Writing injected SQL for node "test.paypulse.not_null_gold_fraud_alerts_event_id.75ab2044c0"
+[0m03:22:07.645887 [debug] [Thread-1 (]: Began executing node test.paypulse.not_null_gold_fraud_alerts_event_id.75ab2044c0
+[0m03:22:07.648798 [debug] [Thread-1 (]: Writing runtime sql for node "test.paypulse.not_null_gold_fraud_alerts_event_id.75ab2044c0"
+[0m03:22:07.649798 [debug] [Thread-1 (]: Using duckdb connection "test.paypulse.not_null_gold_fraud_alerts_event_id.75ab2044c0"
+[0m03:22:07.650345 [debug] [Thread-1 (]: On test.paypulse.not_null_gold_fraud_alerts_event_id.75ab2044c0: BEGIN
+[0m03:22:07.650818 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m03:22:07.653525 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m03:22:07.654085 [debug] [Thread-1 (]: Using duckdb connection "test.paypulse.not_null_gold_fraud_alerts_event_id.75ab2044c0"
+[0m03:22:07.654584 [debug] [Thread-1 (]: On test.paypulse.not_null_gold_fraud_alerts_event_id.75ab2044c0: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "paypulse", "target_name": "dev", "node_id": "test.paypulse.not_null_gold_fraud_alerts_event_id.75ab2044c0"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select event_id
+from "paypulse"."main"."gold_fraud_alerts"
+where event_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m03:22:07.657746 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m03:22:07.679263 [debug] [Thread-1 (]: On test.paypulse.not_null_gold_fraud_alerts_event_id.75ab2044c0: ROLLBACK
+[0m03:22:07.680611 [debug] [Thread-1 (]: On test.paypulse.not_null_gold_fraud_alerts_event_id.75ab2044c0: Close
+[0m03:22:07.681838 [info ] [Thread-1 (]: 2 of 9 PASS not_null_gold_fraud_alerts_event_id ................................ [[32mPASS[0m in 0.15s]
+[0m03:22:07.683993 [debug] [Thread-1 (]: Finished running node test.paypulse.not_null_gold_fraud_alerts_event_id.75ab2044c0
+[0m03:22:07.684857 [debug] [Thread-1 (]: Began running node test.paypulse.not_null_gold_fraud_alerts_risk_level.cc1b4cdc2f
+[0m03:22:07.685977 [info ] [Thread-1 (]: 3 of 9 START test not_null_gold_fraud_alerts_risk_level ........................ [RUN]
+[0m03:22:07.687356 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.paypulse.not_null_gold_fraud_alerts_event_id.75ab2044c0, now test.paypulse.not_null_gold_fraud_alerts_risk_level.cc1b4cdc2f)
+[0m03:22:07.690252 [debug] [Thread-1 (]: Began compiling node test.paypulse.not_null_gold_fraud_alerts_risk_level.cc1b4cdc2f
+[0m03:22:07.737964 [debug] [Thread-1 (]: Writing injected SQL for node "test.paypulse.not_null_gold_fraud_alerts_risk_level.cc1b4cdc2f"
+[0m03:22:07.739275 [debug] [Thread-1 (]: Began executing node test.paypulse.not_null_gold_fraud_alerts_risk_level.cc1b4cdc2f
+[0m03:22:07.742888 [debug] [Thread-1 (]: Writing runtime sql for node "test.paypulse.not_null_gold_fraud_alerts_risk_level.cc1b4cdc2f"
+[0m03:22:07.744074 [debug] [Thread-1 (]: Using duckdb connection "test.paypulse.not_null_gold_fraud_alerts_risk_level.cc1b4cdc2f"
+[0m03:22:07.744626 [debug] [Thread-1 (]: On test.paypulse.not_null_gold_fraud_alerts_risk_level.cc1b4cdc2f: BEGIN
+[0m03:22:07.745121 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m03:22:07.748546 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m03:22:07.749111 [debug] [Thread-1 (]: Using duckdb connection "test.paypulse.not_null_gold_fraud_alerts_risk_level.cc1b4cdc2f"
+[0m03:22:07.751036 [debug] [Thread-1 (]: On test.paypulse.not_null_gold_fraud_alerts_risk_level.cc1b4cdc2f: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "paypulse", "target_name": "dev", "node_id": "test.paypulse.not_null_gold_fraud_alerts_risk_level.cc1b4cdc2f"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select risk_level
+from "paypulse"."main"."gold_fraud_alerts"
+where risk_level is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m03:22:07.792943 [debug] [Thread-1 (]: SQL status: OK in 0.007 seconds
+[0m03:22:07.795710 [debug] [Thread-1 (]: On test.paypulse.not_null_gold_fraud_alerts_risk_level.cc1b4cdc2f: ROLLBACK
+[0m03:22:07.796755 [debug] [Thread-1 (]: On test.paypulse.not_null_gold_fraud_alerts_risk_level.cc1b4cdc2f: Close
+[0m03:22:07.797706 [info ] [Thread-1 (]: 3 of 9 PASS not_null_gold_fraud_alerts_risk_level .............................. [[32mPASS[0m in 0.11s]
+[0m03:22:07.800607 [debug] [Thread-1 (]: Finished running node test.paypulse.not_null_gold_fraud_alerts_risk_level.cc1b4cdc2f
+[0m03:22:07.802610 [debug] [Thread-1 (]: Began running node test.paypulse.not_null_silver_clean_payments_amount_sgd.800cc16e85
+[0m03:22:07.803253 [info ] [Thread-1 (]: 4 of 9 START test not_null_silver_clean_payments_amount_sgd .................... [RUN]
+[0m03:22:07.804055 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.paypulse.not_null_gold_fraud_alerts_risk_level.cc1b4cdc2f, now test.paypulse.not_null_silver_clean_payments_amount_sgd.800cc16e85)
+[0m03:22:07.804567 [debug] [Thread-1 (]: Began compiling node test.paypulse.not_null_silver_clean_payments_amount_sgd.800cc16e85
+[0m03:22:07.839050 [debug] [Thread-1 (]: Writing injected SQL for node "test.paypulse.not_null_silver_clean_payments_amount_sgd.800cc16e85"
+[0m03:22:07.840738 [debug] [Thread-1 (]: Began executing node test.paypulse.not_null_silver_clean_payments_amount_sgd.800cc16e85
+[0m03:22:07.843101 [debug] [Thread-1 (]: Writing runtime sql for node "test.paypulse.not_null_silver_clean_payments_amount_sgd.800cc16e85"
+[0m03:22:07.844083 [debug] [Thread-1 (]: Using duckdb connection "test.paypulse.not_null_silver_clean_payments_amount_sgd.800cc16e85"
+[0m03:22:07.845806 [debug] [Thread-1 (]: On test.paypulse.not_null_silver_clean_payments_amount_sgd.800cc16e85: BEGIN
+[0m03:22:07.846425 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m03:22:07.849763 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m03:22:07.850327 [debug] [Thread-1 (]: Using duckdb connection "test.paypulse.not_null_silver_clean_payments_amount_sgd.800cc16e85"
+[0m03:22:07.850829 [debug] [Thread-1 (]: On test.paypulse.not_null_silver_clean_payments_amount_sgd.800cc16e85: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "paypulse", "target_name": "dev", "node_id": "test.paypulse.not_null_silver_clean_payments_amount_sgd.800cc16e85"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select amount_sgd
+from "paypulse"."main"."silver_clean_payments"
+where amount_sgd is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m03:22:07.853400 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m03:22:07.855756 [debug] [Thread-1 (]: On test.paypulse.not_null_silver_clean_payments_amount_sgd.800cc16e85: ROLLBACK
+[0m03:22:07.856748 [debug] [Thread-1 (]: On test.paypulse.not_null_silver_clean_payments_amount_sgd.800cc16e85: Close
+[0m03:22:07.857794 [info ] [Thread-1 (]: 4 of 9 PASS not_null_silver_clean_payments_amount_sgd .......................... [[32mPASS[0m in 0.05s]
+[0m03:22:07.858832 [debug] [Thread-1 (]: Finished running node test.paypulse.not_null_silver_clean_payments_amount_sgd.800cc16e85
+[0m03:22:07.859431 [debug] [Thread-1 (]: Began running node test.paypulse.not_null_silver_clean_payments_event_id.bd1a58541c
+[0m03:22:07.860007 [info ] [Thread-1 (]: 5 of 9 START test not_null_silver_clean_payments_event_id ...................... [RUN]
+[0m03:22:07.900679 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.paypulse.not_null_silver_clean_payments_amount_sgd.800cc16e85, now test.paypulse.not_null_silver_clean_payments_event_id.bd1a58541c)
+[0m03:22:07.901826 [debug] [Thread-1 (]: Began compiling node test.paypulse.not_null_silver_clean_payments_event_id.bd1a58541c
+[0m03:22:07.965984 [debug] [Thread-1 (]: Writing injected SQL for node "test.paypulse.not_null_silver_clean_payments_event_id.bd1a58541c"
+[0m03:22:07.967329 [debug] [Thread-1 (]: Began executing node test.paypulse.not_null_silver_clean_payments_event_id.bd1a58541c
+[0m03:22:07.970655 [debug] [Thread-1 (]: Writing runtime sql for node "test.paypulse.not_null_silver_clean_payments_event_id.bd1a58541c"
+[0m03:22:07.972093 [debug] [Thread-1 (]: Using duckdb connection "test.paypulse.not_null_silver_clean_payments_event_id.bd1a58541c"
+[0m03:22:07.972947 [debug] [Thread-1 (]: On test.paypulse.not_null_silver_clean_payments_event_id.bd1a58541c: BEGIN
+[0m03:22:07.975797 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m03:22:07.980845 [debug] [Thread-1 (]: SQL status: OK in 0.005 seconds
+[0m03:22:07.982143 [debug] [Thread-1 (]: Using duckdb connection "test.paypulse.not_null_silver_clean_payments_event_id.bd1a58541c"
+[0m03:22:07.983341 [debug] [Thread-1 (]: On test.paypulse.not_null_silver_clean_payments_event_id.bd1a58541c: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "paypulse", "target_name": "dev", "node_id": "test.paypulse.not_null_silver_clean_payments_event_id.bd1a58541c"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select event_id
+from "paypulse"."main"."silver_clean_payments"
+where event_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m03:22:07.986152 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m03:22:07.988224 [debug] [Thread-1 (]: On test.paypulse.not_null_silver_clean_payments_event_id.bd1a58541c: ROLLBACK
+[0m03:22:07.989321 [debug] [Thread-1 (]: On test.paypulse.not_null_silver_clean_payments_event_id.bd1a58541c: Close
+[0m03:22:07.990232 [info ] [Thread-1 (]: 5 of 9 PASS not_null_silver_clean_payments_event_id ............................ [[32mPASS[0m in 0.13s]
+[0m03:22:07.991264 [debug] [Thread-1 (]: Finished running node test.paypulse.not_null_silver_clean_payments_event_id.bd1a58541c
+[0m03:22:07.991829 [debug] [Thread-1 (]: Began running node test.paypulse.not_null_silver_clean_payments_transfer_id.d13244a115
+[0m03:22:07.992412 [info ] [Thread-1 (]: 6 of 9 START test not_null_silver_clean_payments_transfer_id ................... [RUN]
+[0m03:22:07.993190 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.paypulse.not_null_silver_clean_payments_event_id.bd1a58541c, now test.paypulse.not_null_silver_clean_payments_transfer_id.d13244a115)
+[0m03:22:07.993727 [debug] [Thread-1 (]: Began compiling node test.paypulse.not_null_silver_clean_payments_transfer_id.d13244a115
+[0m03:22:08.022588 [debug] [Thread-1 (]: Writing injected SQL for node "test.paypulse.not_null_silver_clean_payments_transfer_id.d13244a115"
+[0m03:22:08.024146 [debug] [Thread-1 (]: Began executing node test.paypulse.not_null_silver_clean_payments_transfer_id.d13244a115
+[0m03:22:08.027971 [debug] [Thread-1 (]: Writing runtime sql for node "test.paypulse.not_null_silver_clean_payments_transfer_id.d13244a115"
+[0m03:22:08.029229 [debug] [Thread-1 (]: Using duckdb connection "test.paypulse.not_null_silver_clean_payments_transfer_id.d13244a115"
+[0m03:22:08.029882 [debug] [Thread-1 (]: On test.paypulse.not_null_silver_clean_payments_transfer_id.d13244a115: BEGIN
+[0m03:22:08.030607 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m03:22:08.034020 [debug] [Thread-1 (]: SQL status: OK in 0.004 seconds
+[0m03:22:08.034832 [debug] [Thread-1 (]: Using duckdb connection "test.paypulse.not_null_silver_clean_payments_transfer_id.d13244a115"
+[0m03:22:08.035386 [debug] [Thread-1 (]: On test.paypulse.not_null_silver_clean_payments_transfer_id.d13244a115: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "paypulse", "target_name": "dev", "node_id": "test.paypulse.not_null_silver_clean_payments_transfer_id.d13244a115"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select transfer_id
+from "paypulse"."main"."silver_clean_payments"
+where transfer_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m03:22:08.037554 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m03:22:08.039775 [debug] [Thread-1 (]: On test.paypulse.not_null_silver_clean_payments_transfer_id.d13244a115: ROLLBACK
+[0m03:22:08.041054 [debug] [Thread-1 (]: On test.paypulse.not_null_silver_clean_payments_transfer_id.d13244a115: Close
+[0m03:22:08.041948 [info ] [Thread-1 (]: 6 of 9 PASS not_null_silver_clean_payments_transfer_id ......................... [[32mPASS[0m in 0.05s]
+[0m03:22:08.043887 [debug] [Thread-1 (]: Finished running node test.paypulse.not_null_silver_clean_payments_transfer_id.d13244a115
+[0m03:22:08.045266 [debug] [Thread-1 (]: Began running node test.paypulse.unique_gold_fraud_alerts_event_id.a10ff6cde3
+[0m03:22:08.046365 [info ] [Thread-1 (]: 7 of 9 START test unique_gold_fraud_alerts_event_id ............................ [RUN]
+[0m03:22:08.052580 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.paypulse.not_null_silver_clean_payments_transfer_id.d13244a115, now test.paypulse.unique_gold_fraud_alerts_event_id.a10ff6cde3)
+[0m03:22:08.053545 [debug] [Thread-1 (]: Began compiling node test.paypulse.unique_gold_fraud_alerts_event_id.a10ff6cde3
+[0m03:22:08.075532 [debug] [Thread-1 (]: Writing injected SQL for node "test.paypulse.unique_gold_fraud_alerts_event_id.a10ff6cde3"
+[0m03:22:08.077787 [debug] [Thread-1 (]: Began executing node test.paypulse.unique_gold_fraud_alerts_event_id.a10ff6cde3
+[0m03:22:08.084069 [debug] [Thread-1 (]: Writing runtime sql for node "test.paypulse.unique_gold_fraud_alerts_event_id.a10ff6cde3"
+[0m03:22:08.096442 [debug] [Thread-1 (]: Using duckdb connection "test.paypulse.unique_gold_fraud_alerts_event_id.a10ff6cde3"
+[0m03:22:08.097390 [debug] [Thread-1 (]: On test.paypulse.unique_gold_fraud_alerts_event_id.a10ff6cde3: BEGIN
+[0m03:22:08.098016 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m03:22:08.103233 [debug] [Thread-1 (]: SQL status: OK in 0.005 seconds
+[0m03:22:08.103825 [debug] [Thread-1 (]: Using duckdb connection "test.paypulse.unique_gold_fraud_alerts_event_id.a10ff6cde3"
+[0m03:22:08.104632 [debug] [Thread-1 (]: On test.paypulse.unique_gold_fraud_alerts_event_id.a10ff6cde3: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "paypulse", "target_name": "dev", "node_id": "test.paypulse.unique_gold_fraud_alerts_event_id.a10ff6cde3"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    event_id as unique_field,
+    count(*) as n_records
+
+from "paypulse"."main"."gold_fraud_alerts"
+where event_id is not null
+group by event_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m03:22:08.114925 [debug] [Thread-1 (]: SQL status: OK in 0.009 seconds
+[0m03:22:08.117942 [debug] [Thread-1 (]: On test.paypulse.unique_gold_fraud_alerts_event_id.a10ff6cde3: ROLLBACK
+[0m03:22:08.119263 [debug] [Thread-1 (]: On test.paypulse.unique_gold_fraud_alerts_event_id.a10ff6cde3: Close
+[0m03:22:08.120468 [info ] [Thread-1 (]: 7 of 9 PASS unique_gold_fraud_alerts_event_id .................................. [[32mPASS[0m in 0.07s]
+[0m03:22:08.122384 [debug] [Thread-1 (]: Finished running node test.paypulse.unique_gold_fraud_alerts_event_id.a10ff6cde3
+[0m03:22:08.123274 [debug] [Thread-1 (]: Began running node test.paypulse.unique_silver_clean_payments_event_id.443b1ad5fd
+[0m03:22:08.124618 [info ] [Thread-1 (]: 8 of 9 START test unique_silver_clean_payments_event_id ........................ [RUN]
+[0m03:22:08.126546 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.paypulse.unique_gold_fraud_alerts_event_id.a10ff6cde3, now test.paypulse.unique_silver_clean_payments_event_id.443b1ad5fd)
+[0m03:22:08.130840 [debug] [Thread-1 (]: Began compiling node test.paypulse.unique_silver_clean_payments_event_id.443b1ad5fd
+[0m03:22:08.145100 [debug] [Thread-1 (]: Writing injected SQL for node "test.paypulse.unique_silver_clean_payments_event_id.443b1ad5fd"
+[0m03:22:08.147883 [debug] [Thread-1 (]: Began executing node test.paypulse.unique_silver_clean_payments_event_id.443b1ad5fd
+[0m03:22:08.150397 [debug] [Thread-1 (]: Writing runtime sql for node "test.paypulse.unique_silver_clean_payments_event_id.443b1ad5fd"
+[0m03:22:08.151411 [debug] [Thread-1 (]: Using duckdb connection "test.paypulse.unique_silver_clean_payments_event_id.443b1ad5fd"
+[0m03:22:08.151935 [debug] [Thread-1 (]: On test.paypulse.unique_silver_clean_payments_event_id.443b1ad5fd: BEGIN
+[0m03:22:08.152402 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m03:22:08.156027 [debug] [Thread-1 (]: SQL status: OK in 0.004 seconds
+[0m03:22:08.156882 [debug] [Thread-1 (]: Using duckdb connection "test.paypulse.unique_silver_clean_payments_event_id.443b1ad5fd"
+[0m03:22:08.157801 [debug] [Thread-1 (]: On test.paypulse.unique_silver_clean_payments_event_id.443b1ad5fd: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "paypulse", "target_name": "dev", "node_id": "test.paypulse.unique_silver_clean_payments_event_id.443b1ad5fd"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    event_id as unique_field,
+    count(*) as n_records
+
+from "paypulse"."main"."silver_clean_payments"
+where event_id is not null
+group by event_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m03:22:08.162305 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m03:22:08.165124 [debug] [Thread-1 (]: On test.paypulse.unique_silver_clean_payments_event_id.443b1ad5fd: ROLLBACK
+[0m03:22:08.166179 [debug] [Thread-1 (]: On test.paypulse.unique_silver_clean_payments_event_id.443b1ad5fd: Close
+[0m03:22:08.167079 [info ] [Thread-1 (]: 8 of 9 PASS unique_silver_clean_payments_event_id .............................. [[32mPASS[0m in 0.04s]
+[0m03:22:08.168619 [debug] [Thread-1 (]: Finished running node test.paypulse.unique_silver_clean_payments_event_id.443b1ad5fd
+[0m03:22:08.169629 [debug] [Thread-1 (]: Began running node test.paypulse.unique_silver_clean_payments_transfer_id.81ad027027
+[0m03:22:08.170623 [info ] [Thread-1 (]: 9 of 9 START test unique_silver_clean_payments_transfer_id ..................... [RUN]
+[0m03:22:08.171564 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.paypulse.unique_silver_clean_payments_event_id.443b1ad5fd, now test.paypulse.unique_silver_clean_payments_transfer_id.81ad027027)
+[0m03:22:08.172336 [debug] [Thread-1 (]: Began compiling node test.paypulse.unique_silver_clean_payments_transfer_id.81ad027027
+[0m03:22:08.186507 [debug] [Thread-1 (]: Writing injected SQL for node "test.paypulse.unique_silver_clean_payments_transfer_id.81ad027027"
+[0m03:22:08.187662 [debug] [Thread-1 (]: Began executing node test.paypulse.unique_silver_clean_payments_transfer_id.81ad027027
+[0m03:22:08.190067 [debug] [Thread-1 (]: Writing runtime sql for node "test.paypulse.unique_silver_clean_payments_transfer_id.81ad027027"
+[0m03:22:08.191352 [debug] [Thread-1 (]: Using duckdb connection "test.paypulse.unique_silver_clean_payments_transfer_id.81ad027027"
+[0m03:22:08.192224 [debug] [Thread-1 (]: On test.paypulse.unique_silver_clean_payments_transfer_id.81ad027027: BEGIN
+[0m03:22:08.193229 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m03:22:08.210634 [debug] [Thread-1 (]: SQL status: OK in 0.017 seconds
+[0m03:22:08.211543 [debug] [Thread-1 (]: Using duckdb connection "test.paypulse.unique_silver_clean_payments_transfer_id.81ad027027"
+[0m03:22:08.213159 [debug] [Thread-1 (]: On test.paypulse.unique_silver_clean_payments_transfer_id.81ad027027: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "paypulse", "target_name": "dev", "node_id": "test.paypulse.unique_silver_clean_payments_transfer_id.81ad027027"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    transfer_id as unique_field,
+    count(*) as n_records
+
+from "paypulse"."main"."silver_clean_payments"
+where transfer_id is not null
+group by transfer_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m03:22:08.219176 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m03:22:08.242100 [debug] [Thread-1 (]: On test.paypulse.unique_silver_clean_payments_transfer_id.81ad027027: ROLLBACK
+[0m03:22:08.246155 [debug] [Thread-1 (]: On test.paypulse.unique_silver_clean_payments_transfer_id.81ad027027: Close
+[0m03:22:08.247496 [info ] [Thread-1 (]: 9 of 9 PASS unique_silver_clean_payments_transfer_id ........................... [[32mPASS[0m in 0.08s]
+[0m03:22:08.248985 [debug] [Thread-1 (]: Finished running node test.paypulse.unique_silver_clean_payments_transfer_id.81ad027027
+[0m03:22:08.250655 [debug] [MainThread]: Using duckdb connection "master"
+[0m03:22:08.251278 [debug] [MainThread]: On master: BEGIN
+[0m03:22:08.251823 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m03:22:08.309502 [debug] [MainThread]: SQL status: OK in 0.057 seconds
+[0m03:22:08.310421 [debug] [MainThread]: On master: COMMIT
+[0m03:22:08.311214 [debug] [MainThread]: Using duckdb connection "master"
+[0m03:22:08.311979 [debug] [MainThread]: On master: COMMIT
+[0m03:22:08.313163 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m03:22:08.314498 [debug] [MainThread]: On master: Close
+[0m03:22:08.315762 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m03:22:08.316360 [debug] [MainThread]: Connection 'test.paypulse.unique_silver_clean_payments_transfer_id.81ad027027' was properly closed.
+[0m03:22:08.317564 [info ] [MainThread]: 
+[0m03:22:08.318347 [info ] [MainThread]: Finished running 9 data tests in 0 hours 0 minutes and 1.36 seconds (1.36s).
+[0m03:22:08.321149 [debug] [MainThread]: Command end result
+[0m03:22:08.434021 [debug] [MainThread]: Wrote artifact WritableManifest to pipelines/dbt/target/manifest.json
+[0m03:22:08.439136 [debug] [MainThread]: Wrote artifact SemanticManifest to pipelines/dbt/target/semantic_manifest.json
+[0m03:22:08.442898 [debug] [MainThread]: Wrote artifact OsiDocument to pipelines/dbt/target/osi_document.json
+[0m03:22:08.456598 [debug] [MainThread]: Wrote artifact RunExecutionResult to pipelines/dbt/target/run_results.json
+[0m03:22:08.457070 [info ] [MainThread]: 
+[0m03:22:08.458829 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m03:22:08.459522 [info ] [MainThread]: 
+[0m03:22:08.460194 [info ] [MainThread]: Done. PASS=9 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=9
+[0m03:22:08.461331 [debug] [MainThread]: Resource report: {"command_name": "test", "command_success": true, "command_wall_clock_time": 5.0699935, "process_in_blocks": "0", "process_kernel_time": 0.705208, "process_mem_max_rss": "179781632", "process_out_blocks": "0", "process_user_time": 5.249644}
+[0m03:22:08.466541 [debug] [MainThread]: Command `dbt test` succeeded at 03:22:08.465671 after 5.07 seconds
+[0m03:22:08.467960 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1101057f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11126ae10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1109a2a50>]}
+[0m03:22:08.470105 [debug] [MainThread]: Flushing usage events
+[0m03:22:09.690342 [debug] [MainThread]: An error was encountered while trying to flush usage events

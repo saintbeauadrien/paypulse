@@ -12,3 +12,6 @@ pipelines/dbt/dbt_packages/
 **/.terraform/
 *.tfstate
 *.tfstate.*
+.venv-dbt/
+*.duckdb
+*.duckdb.wal
