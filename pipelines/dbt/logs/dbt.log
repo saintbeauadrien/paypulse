@@ -917,3 +917,49 @@ having count(*) > 1
 [0m03:22:08.467960 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1101057f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11126ae10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1109a2a50>]}
 [0m03:22:08.470105 [debug] [MainThread]: Flushing usage events
 [0m03:22:09.690342 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m03:44:02.048920 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f3a1280>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f427e60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f5c4560>]}
+
+
+============================== 03:44:02.065987 | b590c14a-e503-4ef3-a422-b5eafba9bff8 ==============================
+[0m03:44:02.065987 [info ] [MainThread]: Running with dbt=1.12.8
+[0m03:44:02.067235 [debug] [MainThread]: running dbt with arguments {'target_path': 'None', 'quiet': 'False', 'static_parser': 'True', 'log_format': 'default', 'indirect_selection': 'eager', 'profiles_dir': 'pipelines/dbt', 'debug': 'False', 'partial_parse': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'fail_fast': 'False', 'invocation_command': 'dbt parse --project-dir pipelines/dbt --profiles-dir pipelines/dbt', 'maximum_seed_size_mib': '1', 'cache_selected_only': 'False', 'printer_width': '80', 'version_check': 'True', 'warn_error': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'no_print': 'None', 'hints_enabled': 'True', 'log_path': 'pipelines/dbt/logs', 'write_json': 'True', 'use_experimental_parser': 'False', 'empty': 'None', 'use_colors': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m03:44:03.804073 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'b590c14a-e503-4ef3-a422-b5eafba9bff8', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f964e30>]}
+[0m03:44:04.150432 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'b590c14a-e503-4ef3-a422-b5eafba9bff8', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f784d10>]}
+[0m03:44:04.158691 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m03:44:05.046905 [debug] [MainThread]: checksum: a773cd42879c8348fb71175dd68e225c51f0e16623b437dfface7c03af0e9129, vars: {}, profile: paypulse, target: dev, version: 1.12.8
+[0m03:44:05.828380 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m03:44:05.829107 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m03:44:05.829814 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m03:44:05.862937 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'b590c14a-e503-4ef3-a422-b5eafba9bff8', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f7dc320>]}
+[0m03:44:05.876506 [info ] [MainThread]: Performance info: pipelines/dbt/target/perf_info.json
+[0m03:44:06.586266 [debug] [MainThread]: Wrote artifact WritableManifest to pipelines/dbt/target/manifest.json
+[0m03:44:06.592807 [debug] [MainThread]: Wrote artifact SemanticManifest to pipelines/dbt/target/semantic_manifest.json
+[0m03:44:06.657267 [debug] [MainThread]: Wrote artifact OsiDocument to pipelines/dbt/target/osi_document.json
+[0m03:44:06.660186 [debug] [MainThread]: Resource report: {"command_name": "parse", "command_success": true, "command_wall_clock_time": 4.842541, "process_in_blocks": "0", "process_kernel_time": 0.744419, "process_mem_max_rss": "119316480", "process_out_blocks": "0", "process_user_time": 4.322825}
+[0m03:44:06.661181 [debug] [MainThread]: Command `dbt parse` succeeded at 03:44:06.660943 after 4.84 seconds
+[0m03:44:06.662080 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10fa0c320>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d36b980>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10fb94590>]}
+[0m03:44:06.662853 [debug] [MainThread]: Flushing usage events
+[0m03:44:08.137649 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m03:45:44.922555 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c742660>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f2914f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f2911c0>]}
+
+
+============================== 03:45:44.935355 | 8f3d33d0-46e9-4abb-b13f-4ea0fb5b982d ==============================
+[0m03:45:44.935355 [info ] [MainThread]: Running with dbt=1.12.8
+[0m03:45:44.936701 [debug] [MainThread]: running dbt with arguments {'empty': 'None', 'introspect': 'True', 'log_format': 'default', 'version_check': 'True', 'printer_width': '80', 'target_path': 'None', 'profiles_dir': 'pipelines/dbt', 'quiet': 'False', 'no_print': 'None', 'write_json': 'True', 'cache_selected_only': 'False', 'hints_enabled': 'True', 'use_experimental_parser': 'False', 'warn_error': 'None', 'send_anonymous_usage_stats': 'True', 'fail_fast': 'False', 'maximum_seed_size_mib': '1', 'use_colors': 'True', 'static_parser': 'True', 'invocation_command': 'dbt parse --project-dir pipelines/dbt --profiles-dir pipelines/dbt', 'log_path': 'pipelines/dbt/logs', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'partial_parse': 'True', 'log_cache_events': 'False', 'indirect_selection': 'eager', 'debug': 'False'}
+[0m03:45:45.547753 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '8f3d33d0-46e9-4abb-b13f-4ea0fb5b982d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f2b49b0>]}
+[0m03:45:45.658711 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '8f3d33d0-46e9-4abb-b13f-4ea0fb5b982d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f309e50>]}
+[0m03:45:45.662932 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m03:45:45.859862 [debug] [MainThread]: checksum: a773cd42879c8348fb71175dd68e225c51f0e16623b437dfface7c03af0e9129, vars: {}, profile: paypulse, target: dev, version: 1.12.8
+[0m03:45:46.219272 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m03:45:46.220059 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m03:45:46.220566 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m03:45:46.239998 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '8f3d33d0-46e9-4abb-b13f-4ea0fb5b982d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f856240>]}
+[0m03:45:46.246811 [info ] [MainThread]: Performance info: pipelines/dbt/target/perf_info.json
+[0m03:45:46.668432 [debug] [MainThread]: Wrote artifact WritableManifest to pipelines/dbt/target/manifest.json
+[0m03:45:46.674551 [debug] [MainThread]: Wrote artifact SemanticManifest to pipelines/dbt/target/semantic_manifest.json
+[0m03:45:46.722478 [debug] [MainThread]: Wrote artifact OsiDocument to pipelines/dbt/target/osi_document.json
+[0m03:45:46.723716 [debug] [MainThread]: Resource report: {"command_name": "parse", "command_success": true, "command_wall_clock_time": 2.0035207, "process_in_blocks": "0", "process_kernel_time": 0.677437, "process_mem_max_rss": "122892288", "process_out_blocks": "0", "process_user_time": 4.164635}
+[0m03:45:46.724409 [debug] [MainThread]: Command `dbt parse` succeeded at 03:45:46.724258 after 2.00 seconds
+[0m03:45:46.725390 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10fa03830>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ee111c0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e7fdc70>]}
+[0m03:45:46.727988 [debug] [MainThread]: Flushing usage events
+[0m03:45:48.097475 [debug] [MainThread]: An error was encountered while trying to flush usage events
