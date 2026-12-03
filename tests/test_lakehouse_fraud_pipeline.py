@@ -1,5 +1,6 @@
-from datetime import datetime, timedelta, timezone
+from datetime import UTC, datetime, timedelta
 from decimal import Decimal
+
 import duckdb
 import pandas as pd
 
@@ -8,7 +9,7 @@ def test_silver_deduplication_and_gold_fraud_detection(tmp_path):
     bronze_dir = tmp_path / "bronze" / "dt=2026-12-04"
     bronze_dir.mkdir(parents=True)
 
-    base_time = datetime(2026, 12, 4, 10, 0, 0, tzinfo=timezone.utc)
+    base_time = datetime(2026, 12, 4, 10, 0, 0, tzinfo=UTC)
 
     records = [
         {
